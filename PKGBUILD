@@ -8,6 +8,7 @@ url="https://github.com/lusoterra/hyd"
 license=('AGPL-3.0-or-later')
 depends=('curl' 'openssl' 'zlib' 'nlohmann-json' 'simdjson' 'bash')
 makedepends=('cmake' 'ninja' 'python')
+conflicts=("hyd-git" "hyd")
 backup=('etc/hydd.conf')
 install=hydd.install
 validpgpkeys=('13EA3CFB9ABC093823509BD668C62637ED987692')
