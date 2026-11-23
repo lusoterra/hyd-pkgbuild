@@ -15,7 +15,7 @@ source=("$pkgname-$pkgver.tar.gz::https://github.com/lusoterra/hyd/releases/down
         "$pkgname-$pkgver.tar.gz.asc::https://github.com/lusoterra/hyd/releases/download/v$pkgver/$pkgname-$pkgver.tar.gz.asc"
         'hyd.tmpfiles'
         'hydd-perms.conf')
-sha256sums=('1def02aa1827c59a456c857de3217a6d68c8190a959660e67238b2c2792dbe60'
+sha256sums=('5de6a593ad5e741074233de007c72d42ab87ec86db113530acab4488ed169c66'
             'SKIP'
             '4be8c96584f6d662d4109e56079a5f688844faf8909f2dfb76c98fd01eb52786'
             '0a6978b457b14a104981634b421d718d1e2e23d464303ea63cc696014124ff56')
