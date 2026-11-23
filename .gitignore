@@ -1,0 +1,6 @@
+pkg/
+src/
+hyd-0.7.1/
+hyd-0.7.1.tar.gz
+hyd-0.7.1.tar.gz.asc
+*.pkg.tar.*
