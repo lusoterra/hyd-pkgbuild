@@ -1,6 +1,6 @@
 # Maintainer: Lev <lev@lusosterone.net>
 pkgname=hyd
-pkgver=0.7.1
+pkgver=0.7.2
 pkgrel=1
 pkgdesc="Read-only C++ mirror of the Hydrus Public Tag Repository with a Client API subset"
 arch=('x86_64' 'aarch64')
@@ -16,7 +16,7 @@ source=("$pkgname-$pkgver.tar.gz::https://github.com/lusoterra/hyd/releases/down
         "$pkgname-$pkgver.tar.gz.asc::https://github.com/lusoterra/hyd/releases/download/v$pkgver/$pkgname-$pkgver.tar.gz.asc"
         'hyd.tmpfiles'
         'hydd-perms.conf')
-sha256sums=('5de6a593ad5e741074233de007c72d42ab87ec86db113530acab4488ed169c66'
+sha256sums=('27ce99a06d53a8e9a6c48cfcfa174cef7dc20a2f8a4071dd1eaaf91eeda87781'
             'SKIP'
             '4be8c96584f6d662d4109e56079a5f688844faf8909f2dfb76c98fd01eb52786'
             '0a6978b457b14a104981634b421d718d1e2e23d464303ea63cc696014124ff56')
